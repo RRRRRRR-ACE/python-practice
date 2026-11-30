@@ -119,6 +119,11 @@ function selectNB(i) {
   curNB = i;
   renderList();
   renderNB();
+  try {
+    window.scrollTo(0, 0);
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+  } catch (e) {}
 }
 
 function escapeHtml(s) {
